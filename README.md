@@ -1,3 +1,15 @@
+## 🔐 Admin Credentials
+
+| Field        | Value            |
+|-------------|------------------|
+| Username    | admin            |
+| Password    | admin123         |
+| Account No. | SUPPERADMIN0     |
+| Role        | Super Admin      |
+| Email       | admin@example.com|
+| Verified    | Yes              |
+
+> ⚠️ **Note:** These credentials are for **development/demo purposes only**. 
 
 ## Live Demo
 
